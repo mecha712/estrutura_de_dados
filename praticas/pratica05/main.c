@@ -19,7 +19,6 @@ int main() {
     }
     printf("\n\n");
  
-    // --- Linear Search ---
     int key = arr[N / 2];
  
     clock_t inicio = clock();
@@ -37,7 +36,6 @@ int main() {
     }
     printf("  Tempo: %.3f us\n\n", tempo_ls);
  
-    // --- Quick Select ---
     int arr_qs[N];
     for (int i = 0; i < N; i++) {
         arr_qs[i] = arr[i];
@@ -55,7 +53,6 @@ int main() {
     printf("  %i-esimo menor elemento: %i\n", k + 1, kth);
     printf("  Tempo: %.3f us\n\n", tempo_qs);
  
-    // --- Comparativo ---
     printf("Comparativo de tempo:\n");
     printf("  Linear Search : %.3f us\n", tempo_ls);
     printf("  Quick Select  : %.3f us\n", tempo_qs);
